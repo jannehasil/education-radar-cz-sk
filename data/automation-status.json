@@ -1,47 +1,47 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-11-30T21:48:51.099Z",
+  "updatedAt": "2026-12-03T10:50:46.670Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
-    "global": 1,
+    "global": 2,
     "europe": 0,
     "region": 0,
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 1,
-    "europe": 0,
+    "global": 4,
+    "europe": 2,
     "region": 0
   },
   "finance": [
     {
       "ticker": "COUR",
-      "date": "2026-11-25",
-      "price": 3.69,
-      "changePct": 2.22,
+      "date": "2026-12-02",
+      "price": 3.98,
+      "changePct": 4.19,
       "currency": "USD"
     },
     {
       "ticker": "DUOL",
-      "date": "2026-11-25",
-      "price": 153.45,
-      "changePct": 4.44,
+      "date": "2026-12-02",
+      "price": 151.66,
+      "changePct": -4.34,
       "currency": "USD"
     },
     {
       "ticker": "DTOL",
-      "date": "2026-11-27",
-      "price": 11.7,
-      "changePct": -0.17,
+      "date": "2026-12-02",
+      "price": 11.72,
+      "changePct": 0,
       "currency": "CAD"
     }
   ],
   "selectionStatus": "deterministic-v2",
   "sourceSummary": {
     "configured": 25,
-    "succeeded": 23,
-    "failed": 2,
+    "succeeded": 24,
+    "failed": 1,
     "languages": [
       "cs",
       "de",
@@ -50,7 +50,7 @@
       "fr",
       "sk"
     ],
-    "parsedItems": 502
+    "parsedItems": 482
   },
   "sourceRuns": [
     {
@@ -116,8 +116,8 @@
     {
       "name": "FE News",
       "language": "en",
-      "ok": true,
-      "parsed": 50
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "eLearning Industry",
@@ -146,8 +146,8 @@
     {
       "name": "EU-Startups",
       "language": "en",
-      "ok": false,
-      "parsed": 0
+      "ok": true,
+      "parsed": 10
     },
     {
       "name": "FRENCHWEB",
@@ -170,8 +170,8 @@
     {
       "name": "Gründerszene",
       "language": "de",
-      "ok": false,
-      "parsed": 0
+      "ok": true,
+      "parsed": 20
     },
     {
       "name": "Genbeta",
@@ -205,14 +205,13 @@
     }
   ],
   "translationStats": {
-    "requested": 1,
-    "succeeded": 1,
+    "requested": 2,
+    "succeeded": 2,
     "failed": 0,
     "provider": "MyMemory"
   },
   "consecutiveEmptyRuns": 0,
   "sourceErrors": [
-    "Zdroj EU-Startups: 403 Forbidden",
-    "Zdroj Gründerszene: 403 Forbidden"
+    "Zdroj FE News: 403 Forbidden"
   ]
 }

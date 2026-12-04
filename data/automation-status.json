@@ -1,47 +1,47 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-03T10:50:46.670Z",
+  "updatedAt": "2026-12-04T17:33:35.272Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
-    "global": 2,
+    "global": 1,
     "europe": 0,
     "region": 0,
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 4,
-    "europe": 2,
+    "global": 3,
+    "europe": 3,
     "region": 0
   },
   "finance": [
     {
       "ticker": "COUR",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "price": 3.98,
-      "changePct": 4.19,
+      "changePct": 0,
       "currency": "USD"
     },
     {
       "ticker": "DUOL",
-      "date": "2026-12-02",
-      "price": 151.66,
-      "changePct": -4.34,
+      "date": "2026-12-03",
+      "price": 155.98,
+      "changePct": 2.85,
       "currency": "USD"
     },
     {
       "ticker": "DTOL",
-      "date": "2026-12-02",
-      "price": 11.72,
-      "changePct": 0,
+      "date": "2026-12-03",
+      "price": 11.95,
+      "changePct": 1.96,
       "currency": "CAD"
     }
   ],
   "selectionStatus": "deterministic-v2",
   "sourceSummary": {
     "configured": 25,
-    "succeeded": 24,
-    "failed": 1,
+    "succeeded": 23,
+    "failed": 2,
     "languages": [
       "cs",
       "de",
@@ -50,7 +50,7 @@
       "fr",
       "sk"
     ],
-    "parsedItems": 482
+    "parsedItems": 472
   },
   "sourceRuns": [
     {
@@ -146,8 +146,8 @@
     {
       "name": "EU-Startups",
       "language": "en",
-      "ok": true,
-      "parsed": 10
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "FRENCHWEB",
@@ -205,13 +205,14 @@
     }
   ],
   "translationStats": {
-    "requested": 2,
-    "succeeded": 2,
+    "requested": 1,
+    "succeeded": 1,
     "failed": 0,
     "provider": "MyMemory"
   },
   "consecutiveEmptyRuns": 0,
   "sourceErrors": [
+    "Zdroj EU-Startups: 403 Forbidden",
     "Zdroj FE News: 403 Forbidden"
   ]
 }

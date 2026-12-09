@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-07T22:18:29.525Z",
+  "updatedAt": "2026-12-09T23:47:17.952Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
     "global": 0,
@@ -10,30 +10,30 @@
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 0,
-    "europe": 0,
+    "global": 3,
+    "europe": 3,
     "region": 0
   },
   "finance": [
     {
       "ticker": "COUR",
-      "date": "2026-12-04",
-      "price": 3.9,
-      "changePct": -2.01,
+      "date": "2026-12-08",
+      "price": 3.83,
+      "changePct": 0.26,
       "currency": "USD"
     },
     {
       "ticker": "DUOL",
-      "date": "2026-12-04",
-      "price": 161.3,
-      "changePct": 3.41,
+      "date": "2026-12-08",
+      "price": 165.65,
+      "changePct": 1.68,
       "currency": "USD"
     },
     {
       "ticker": "DTOL",
-      "date": "2026-12-04",
-      "price": 12.32,
-      "changePct": 3.1,
+      "date": "2026-12-08",
+      "price": 12.47,
+      "changePct": 0.32,
       "currency": "CAD"
     }
   ],
@@ -50,7 +50,7 @@
       "fr",
       "sk"
     ],
-    "parsedItems": 452
+    "parsedItems": 462
   },
   "sourceRuns": [
     {
@@ -104,8 +104,8 @@
     {
       "name": "Class Central Report",
       "language": "en",
-      "ok": true,
-      "parsed": 10
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "Learning News",
@@ -182,8 +182,8 @@
     {
       "name": "Lupa.cz",
       "language": "cs",
-      "ok": false,
-      "parsed": 0
+      "ok": true,
+      "parsed": 20
     },
     {
       "name": "CzechCrunch",
@@ -205,15 +205,16 @@
     }
   ],
   "translationStats": {
-    "requested": 0,
+    "requested": 1,
     "succeeded": 0,
-    "failed": 0,
+    "failed": 1,
     "provider": "MyMemory"
   },
-  "consecutiveEmptyRuns": 1,
+  "consecutiveEmptyRuns": 2,
   "sourceErrors": [
-    "Zdroj FE News: 403 Forbidden",
+    "Zdroj Class Central Report: 403 Forbidden",
     "Zdroj EU-Startups: 403 Forbidden",
-    "Zdroj Lupa.cz: The operation was aborted due to timeout"
+    "Zdroj FE News: 403 Forbidden",
+    "TalentLMS Blog: překlad en: HTTP 429"
   ]
 }

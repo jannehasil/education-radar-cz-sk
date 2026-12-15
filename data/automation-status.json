@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-12T01:59:44.503Z",
+  "updatedAt": "2026-12-15T05:54:53.901Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
-    "global": 1,
-    "europe": 1,
+    "global": 0,
+    "europe": 0,
     "region": 0,
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 4,
-    "europe": 7,
+    "global": 0,
+    "europe": 1,
     "region": 0
   },
   "finance": [
     {
       "ticker": "COUR",
-      "date": "2026-12-10",
-      "price": 3.6,
-      "changePct": -7.22,
+      "date": "2026-12-14",
+      "price": 3.7,
+      "changePct": 0.27,
       "currency": "USD"
     },
     {
       "ticker": "DUOL",
-      "date": "2026-12-10",
-      "price": 157.59,
-      "changePct": -5.86,
+      "date": "2026-12-14",
+      "price": 161.4,
+      "changePct": -2.99,
       "currency": "USD"
     },
     {
       "ticker": "DTOL",
-      "date": "2026-12-10",
-      "price": 12.03,
-      "changePct": -0.08,
+      "date": "2026-12-14",
+      "price": 11.77,
+      "changePct": -3.92,
       "currency": "CAD"
     }
   ],
@@ -104,8 +104,8 @@
     {
       "name": "Class Central Report",
       "language": "en",
-      "ok": true,
-      "parsed": 10
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "Learning News",
@@ -129,7 +129,7 @@
       "name": "The PIE News",
       "language": "en",
       "ok": true,
-      "parsed": 10
+      "parsed": 0
     },
     {
       "name": "PR Newswire Education",
@@ -170,8 +170,8 @@
     {
       "name": "Gründerszene",
       "language": "de",
-      "ok": false,
-      "parsed": 0
+      "ok": true,
+      "parsed": 20
     },
     {
       "name": "Genbeta",
@@ -205,14 +205,14 @@
     }
   ],
   "translationStats": {
-    "requested": 2,
-    "succeeded": 2,
+    "requested": 0,
+    "succeeded": 0,
     "failed": 0,
     "provider": "MyMemory"
   },
-  "consecutiveEmptyRuns": 0,
+  "consecutiveEmptyRuns": 1,
   "sourceErrors": [
     "Zdroj EU-Startups: 403 Forbidden",
-    "Zdroj Gründerszene: 403 Forbidden"
+    "Zdroj Class Central Report: 403 Forbidden"
   ]
 }

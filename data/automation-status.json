@@ -1,47 +1,33 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-16T19:13:11.854Z",
+  "updatedAt": "2026-12-18T15:29:44.457Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
     "global": 1,
-    "europe": 1,
+    "europe": 2,
     "region": 0,
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 3,
-    "europe": 5,
+    "global": 4,
+    "europe": 8,
     "region": 0
   },
   "finance": [
     {
-      "ticker": "COUR",
-      "date": "2026-12-15",
-      "price": 3.65,
-      "changePct": -1.35,
-      "currency": "USD"
-    },
-    {
-      "ticker": "DUOL",
-      "date": "2026-12-15",
-      "price": 161.3,
-      "changePct": -0.06,
-      "currency": "USD"
-    },
-    {
       "ticker": "DTOL",
-      "date": "2026-12-15",
-      "price": 12,
-      "changePct": 1.95,
+      "date": "2026-12-17",
+      "price": 12.22,
+      "changePct": 4.98,
       "currency": "CAD"
     }
   ],
   "selectionStatus": "deterministic-v2",
   "sourceSummary": {
     "configured": 25,
-    "succeeded": 24,
-    "failed": 1,
+    "succeeded": 23,
+    "failed": 2,
     "languages": [
       "cs",
       "de",
@@ -50,7 +36,7 @@
       "fr",
       "sk"
     ],
-    "parsedItems": 562
+    "parsedItems": 462
   },
   "sourceRuns": [
     {
@@ -110,8 +96,8 @@
     {
       "name": "Learning News",
       "language": "en",
-      "ok": true,
-      "parsed": 100
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "FE News",
@@ -205,13 +191,16 @@
     }
   ],
   "translationStats": {
-    "requested": 2,
-    "succeeded": 2,
+    "requested": 3,
+    "succeeded": 3,
     "failed": 0,
     "provider": "MyMemory"
   },
   "consecutiveEmptyRuns": 0,
   "sourceErrors": [
-    "Zdroj EU-Startups: 403 Forbidden"
+    "Zdroj EU-Startups: 403 Forbidden",
+    "Zdroj Learning News: 403 Forbidden",
+    "Finance COUR: The operation was aborted due to timeout",
+    "Finance DUOL: The operation was aborted due to timeout"
   ]
 }

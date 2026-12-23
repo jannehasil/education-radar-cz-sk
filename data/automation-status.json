@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-21T18:25:05.492Z",
+  "updatedAt": "2026-12-23T16:07:43.268Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
     "global": 0,
@@ -10,24 +10,24 @@
     "seduo": 0
   },
   "candidateCounts": {
-    "global": 0,
-    "europe": 1,
+    "global": 1,
+    "europe": 2,
     "region": 0
   },
   "finance": [
     {
       "ticker": "DTOL",
-      "date": "2026-12-18",
-      "price": 12.5,
-      "changePct": 2.29,
+      "date": "2026-12-22",
+      "price": 12.85,
+      "changePct": -0.62,
       "currency": "CAD"
     }
   ],
   "selectionStatus": "deterministic-v2",
   "sourceSummary": {
     "configured": 25,
-    "succeeded": 24,
-    "failed": 1,
+    "succeeded": 23,
+    "failed": 2,
     "languages": [
       "cs",
       "de",
@@ -60,7 +60,7 @@
     {
       "name": "Preply Blog",
       "language": "en",
-      "ok": true,
+      "ok": false,
       "parsed": 0
     },
     {
@@ -199,6 +199,7 @@
   "consecutiveEmptyRuns": 0,
   "sourceErrors": [
     "Zdroj Learning News: 403 Forbidden",
+    "Zdroj Preply Blog: 504 Gateway Timeout",
     "Finance COUR: The operation was aborted due to timeout",
     "Finance DUOL: The operation was aborted due to timeout"
   ]

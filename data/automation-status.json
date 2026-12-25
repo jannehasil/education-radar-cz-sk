@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "automationVersion": "2.0.0",
-  "updatedAt": "2026-12-23T16:07:43.268Z",
+  "updatedAt": "2026-12-25T16:07:29.595Z",
   "timezone": "Europe/Prague",
   "selectedCounts": {
     "global": 0,
-    "europe": 1,
+    "europe": 0,
     "region": 0,
     "seduo": 0
   },
@@ -17,9 +17,9 @@
   "finance": [
     {
       "ticker": "DTOL",
-      "date": "2026-12-22",
-      "price": 12.85,
-      "changePct": -0.62,
+      "date": "2026-12-24",
+      "price": 13.1,
+      "changePct": 1,
       "currency": "CAD"
     }
   ],
@@ -36,7 +36,7 @@
       "fr",
       "sk"
     ],
-    "parsedItems": 472
+    "parsedItems": 452
   },
   "sourceRuns": [
     {
@@ -60,7 +60,7 @@
     {
       "name": "Preply Blog",
       "language": "en",
-      "ok": false,
+      "ok": true,
       "parsed": 0
     },
     {
@@ -90,8 +90,8 @@
     {
       "name": "Class Central Report",
       "language": "en",
-      "ok": true,
-      "parsed": 10
+      "ok": false,
+      "parsed": 0
     },
     {
       "name": "Learning News",
@@ -115,7 +115,7 @@
       "name": "The PIE News",
       "language": "en",
       "ok": true,
-      "parsed": 10
+      "parsed": 0
     },
     {
       "name": "PR Newswire Education",
@@ -191,15 +191,15 @@
     }
   ],
   "translationStats": {
-    "requested": 1,
-    "succeeded": 1,
+    "requested": 0,
+    "succeeded": 0,
     "failed": 0,
     "provider": "MyMemory"
   },
-  "consecutiveEmptyRuns": 0,
+  "consecutiveEmptyRuns": 1,
   "sourceErrors": [
     "Zdroj Learning News: 403 Forbidden",
-    "Zdroj Preply Blog: 504 Gateway Timeout",
+    "Zdroj Class Central Report: 403 Forbidden",
     "Finance COUR: The operation was aborted due to timeout",
     "Finance DUOL: The operation was aborted due to timeout"
   ]
